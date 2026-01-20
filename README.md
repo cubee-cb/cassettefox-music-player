@@ -2,6 +2,8 @@
 
 A local MP3 player for your iOS-app-compatible devices.
 
+![Screenshot of the main Library screen.](screen.png)
+
 That means:
 - iPhone
 - iPad
@@ -19,8 +21,6 @@ Anyway, it has the following features:
 - Editable metadata:
   - Custom display name.
   - Tags.
-
-![Screenshot of the main Library screen.](screen.png)
 
 I made this for a University project, long and stressful story short they didn't like it much. And I'm not about to pay for Apple to release it, so y'all get to have it for free.
 
