@@ -32,7 +32,7 @@
                             </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2V0-K1-L7j">
                                 <rect key="frame" x="10" y="375" width="373" height="101.66666666666669"/>
-                                <string key="text">Cassette Fox is a Local Music Player designed to make playback of your audio files as seamless as possible. Just open up the Files app, drop some into the (Cassette Fox &gt; Default Library) folder, and you're ready to listen!</string>
+                                <string key="text">Cassette Fox is a Local Music Player designed to make playback of your audio files as seamless as possible. Just open up the Files app, drop some MP3s into the (Cassette Fox &gt; Default Library) folder, and you're ready to listen!</string>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
@@ -299,7 +299,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="top" axis="vertical" distribution="equalSpacing" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="a4d-yn-EQp">
-                                <rect key="frame" x="10" y="172" width="373" height="250"/>
+                                <rect key="frame" x="10" y="172" width="373" height="573"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="uHn-TZ-NmB">
                                         <rect key="frame" x="0.0" y="0.0" width="373" height="40"/>
@@ -423,10 +423,10 @@
                                         </constraints>
                                     </view>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="o55-Sx-Oz4">
-                                        <rect key="frame" x="0.0" y="200" width="373" height="50"/>
+                                        <rect key="frame" x="0.0" y="200" width="373" height="373"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" ambiguous="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bZi-lp-xta">
-                                                <rect key="frame" x="0.0" y="5" width="373" height="40"/>
+                                                <rect key="frame" x="8" y="5" width="357" height="40"/>
                                                 <constraints>
                                                     <constraint firstAttribute="height" constant="40" id="rrK-g7-KWo"/>
                                                 </constraints>
@@ -443,7 +443,9 @@
                                         </subviews>
                                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                         <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="bZi-lp-xta" secondAttribute="trailing" constant="8" id="Haz-Ba-baz"/>
                                             <constraint firstAttribute="height" constant="40" id="dCV-E8-6b8"/>
+                                            <constraint firstItem="bZi-lp-xta" firstAttribute="leading" secondItem="o55-Sx-Oz4" secondAttribute="leading" constant="8" id="jjh-1g-N8C"/>
                                         </constraints>
                                     </view>
                                 </subviews>
